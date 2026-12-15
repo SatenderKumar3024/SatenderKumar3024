@@ -7,6 +7,17 @@ Cybersecurity professional specializing in SIEM engineering, detection developme
 <br><br>**Long-term goal:** build scalable detection content, improve SOC maturity, and design future-ready security systems.
 
 
+
+## Featured project — Project 06
+
+**[Gold AI Desk — How to Trade Easily with AI](https://github.com/SatenderKumar3024/xauusd-london-newyork-intelligence/tree/main/project-06-ai-gold-dashboard)**
+
+An XAU/USD research and risk-education dashboard: validated local candles, technical context, hypothetical risk calculations, evidence checks and a structured AI review prompt. Public educational prototype; no live trading or automated signals.
+
+[![Project 06 Gold AI Desk — calculated dashboard preview with fictional data](https://raw.githubusercontent.com/SatenderKumar3024/xauusd-london-newyork-intelligence/main/project-06-ai-gold-dashboard/assets/dashboard-preview.svg)](https://github.com/SatenderKumar3024/xauusd-london-newyork-intelligence/tree/main/project-06-ai-gold-dashboard)
+
+[Project overview](https://github.com/SatenderKumar3024/xauusd-london-newyork-intelligence/tree/main/project-06-ai-gold-dashboard) · [Visual workflow](https://github.com/SatenderKumar3024/xauusd-london-newyork-intelligence/blob/main/project-06-ai-gold-dashboard/assets/research-workflow.svg) · [Source and documentation](https://github.com/SatenderKumar3024/xauusd-london-newyork-intelligence/tree/main/project-06-ai-gold-dashboard/PROJECT_INDEX.md)
+
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/satender-singh2430/)  [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:satenderkumar.analyst@gmail.com) 
 
