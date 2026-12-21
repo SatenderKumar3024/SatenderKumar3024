@@ -32,6 +32,7 @@ I explore the complete lifecycle of modern technology systems — from data acqu
 My objective is to develop secure, explainable, measurable and technically reproducible systems that connect mathematical intelligence with practical engineering.
 
 ---
+![Satender Kumar — Engineering Portfolio](assets/profile-banner.png)
 
 ## 02 · TECHNICAL INTELLIGENCE ECOSYSTEM
 
